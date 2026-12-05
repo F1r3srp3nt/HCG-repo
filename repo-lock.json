@@ -168,6 +168,17 @@
     {
       "architecture": "iphoneos-arm64",
       "channel": "candidate",
+      "filename": "pool/iphoneos-arm64/com.hakmicapitalgroup.hcgnexus_0.7.1~beta1_iphoneos-arm64.deb",
+      "imported_at": "2026-12-05T01:22:47Z",
+      "package": "com.hakmicapitalgroup.hcgnexus",
+      "sha256": "07a718c1a3aad60e5c9edbf5d85abed260ea9058830f2a83c3df2686eccd9735",
+      "size": 2260262,
+      "status": "published",
+      "version": "0.7.1~beta1"
+    },
+    {
+      "architecture": "iphoneos-arm64",
+      "channel": "candidate",
       "filename": "pool/iphoneos-arm64/com.hakmicapitalgroup.hcgsentinel_0.1.0~beta1_iphoneos-arm64.deb",
       "imported_at": "2026-11-21T07:57:28Z",
       "package": "com.hakmicapitalgroup.hcgsentinel",

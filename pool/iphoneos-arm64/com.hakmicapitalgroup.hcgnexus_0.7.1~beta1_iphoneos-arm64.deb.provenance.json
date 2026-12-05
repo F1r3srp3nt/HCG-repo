@@ -1,0 +1,130 @@
+{
+  "architecture": "iphoneos-arm64",
+  "artifact_digest": "sha256:ad0a4bfb081e2eb22492247caff44df26731d648fba7b5b07b70916aa1202f94",
+  "artifact_id": 15835425307,
+  "artifact_name": "hcg-nexus-rootless-deb",
+  "artifact_zip_sha256": "ad0a4bfb081e2eb22492247caff44df26731d648fba7b5b07b70916aa1202f94",
+  "commit": "f0797345cbf315711fd6db503e36d0e6bc92cc67",
+  "downloaded_sha256": "07a718c1a3aad60e5c9edbf5d85abed260ea9058830f2a83c3df2686eccd9735",
+  "filename": "pool/iphoneos-arm64/com.hakmicapitalgroup.hcgnexus_0.7.1~beta1_iphoneos-arm64.deb",
+  "imported_at": "2026-12-05T01:22:47Z",
+  "importer": "hcgrepo 1.0.0",
+  "inspection": {
+    "apps": [],
+    "architecture": "iphoneos-arm64",
+    "binaries": [
+      {
+        "arches": [
+          "arm64",
+          "arm64e"
+        ],
+        "entitlements": null,
+        "libraries": [
+          "/usr/lib/libobjc.A.dylib",
+          "/System/Library/Frameworks/Foundation.framework/Foundation",
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          "/System/Library/Frameworks/UIKit.framework/UIKit",
+          "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+          "/System/Library/Frameworks/Network.framework/Network",
+          "/System/Library/Frameworks/Security.framework/Security",
+          "/usr/lib/libSystem.B.dylib",
+          "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics"
+        ],
+        "minimum_ios": [
+          "15.0"
+        ],
+        "path": "var/jb/Library/MobileSubstrate/DynamicLibraries/HCGNexus.dylib",
+        "signed": true
+      },
+      {
+        "arches": [
+          "arm64",
+          "arm64e"
+        ],
+        "entitlements": null,
+        "libraries": [
+          "/usr/lib/libobjc.A.dylib",
+          "/System/Library/Frameworks/Foundation.framework/Foundation",
+          "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation",
+          "/System/Library/Frameworks/UIKit.framework/UIKit",
+          "/System/Library/Frameworks/QuartzCore.framework/QuartzCore",
+          "/System/Library/Frameworks/Network.framework/Network",
+          "/System/Library/Frameworks/Security.framework/Security",
+          "/System/Library/PrivateFrameworks/Preferences.framework/Preferences",
+          "/usr/lib/libSystem.B.dylib",
+          "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics"
+        ],
+        "minimum_ios": [
+          "15.0"
+        ],
+        "path": "var/jb/Library/PreferenceBundles/HCGNexusPrefs.bundle/HCGNexusPrefs",
+        "signed": true
+      }
+    ],
+    "binary_minimum_ios": "15.0",
+    "depends": "mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0)",
+    "maintainer_scripts": [],
+    "package": "com.hakmicapitalgroup.hcgnexus",
+    "sha256": "07a718c1a3aad60e5c9edbf5d85abed260ea9058830f2a83c3df2686eccd9735",
+    "size": 2260262,
+    "version": "0.7.1~beta1"
+  },
+  "member": "com.hakmicapitalgroup.hcgnexus_0.7.1~beta1_iphoneos-arm64.deb",
+  "package": "com.hakmicapitalgroup.hcgnexus",
+  "repository": "F1r3srp3nt/HCG-Nexus",
+  "request": "hcg-nexus-0.7.1-beta1-rootless",
+  "run_attempt": 1,
+  "run_id": 47305992862,
+  "run_url": "https://github.com/F1r3srp3nt/HCG-Nexus/actions/runs/47305992862",
+  "schema": 1,
+  "sha256": "07a718c1a3aad60e5c9edbf5d85abed260ea9058830f2a83c3df2686eccd9735",
+  "sha512": "23bcc25cca2859b73d3e5756e1a9af6939b62b4d5fb40e0c1fb600f01ab3feb00d577fe670f458cb23c80d94ed939b2434ea1e551818188b8c77b0e1b149599a",
+  "size": 2260262,
+  "source": "github-workflow-artifact",
+  "validation_levels": {
+    "maintainer_script_review": {
+      "executed": false,
+      "note": "the scripts were read (static analysis); they were not run",
+      "scripts": [],
+      "state": "not-applicable"
+    },
+    "script_free_lifecycle": {
+      "note": "dpkg ran on a copy with the maintainer scripts removed: this proves the payload installs, reinstalls, removes and purges cleanly; it does not prove the original maintainer scripts work",
+      "scripts_executed": false,
+      "state": "passed",
+      "steps": [
+        {
+          "ok": true,
+          "problems": [],
+          "status": "install ok installed",
+          "step": "install"
+        },
+        {
+          "ok": true,
+          "problems": [],
+          "status": "install ok installed",
+          "step": "reinstall"
+        },
+        {
+          "ok": true,
+          "problems": [],
+          "status": "not-installed",
+          "step": "remove"
+        },
+        {
+          "ok": true,
+          "problems": [],
+          "status": "not-installed",
+          "step": "purge"
+        }
+      ],
+      "upgrade_from": null
+    },
+    "static_inspection": {
+      "note": "the package was read and checked; nothing was installed",
+      "state": "passed"
+    }
+  },
+  "version": "0.7.1~beta1",
+  "workflow": ".github/workflows/build-package.yml"
+}
