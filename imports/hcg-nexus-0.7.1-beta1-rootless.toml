@@ -1,0 +1,35 @@
+# Owner approval, 4 Dec 2026 (given in the HCG Nexus session and confirmed by the owner in the HCG-repo session on
+# 5 Dec 2026 as "prepare only": import through the Candidate pipeline, publication HELD until the owner says so,
+# because the public repository stays unchanged until the Sileo qualification is complete):
+#   "I authorise preparing and publishing the latest Nexus jailbreak build to HCG Repo Candidate so I can test it.
+#    Keep the stable channel unchanged." / "Do not substitute the old held 0.7.0~beta1 artifact. Preserve existing
+#    access restrictions; do not make a protected package public as a shortcut." / free demo: "Yes, free for
+#    0.7.1~beta1 only".
+#
+# HCG Nexus 0.7.1~beta1 (free Candidate-only demo of a paid tweak), rootless, iOS 15.0+. CI-tested; real-device
+# testing pending. Everything in 0.6.0~beta1, plus the 0.7.0 central registry and evidence layers, and a redesigned
+# Command Mode (ecosystem health; FR33D0M, HCG Server and HCG AI cards that show a live state only from a fresh report;
+# recent activity; an environment capability list). Groundwork only: no remote command is ever executed.
+# Depends: mobilesubstrate | ellekit, preferenceloader, firmware (>= 15.0). No maintainer scripts.
+# Built by HCG-Nexus "Build package" run #41, id 47305992862, from commit f0797345 on branch
+# claude/hcg-nexus-tweak-yb1ii2; .deb 2,260,262 bytes. Submission record: HCG-Nexus
+# docs/release/hcg-nexus-0.7.1-beta1-submission.json (commit 4798ced). Reported by the HCG Nexus session:
+# inspect-package.py --require-new-arm64e-abi 35/35 OK, build ID f0797345cb.
+# Artifact hcg-nexus-rootless-deb (ID 15835425307) expires 2026-12-11. Byte-identical preserved copy: run 47329623174,
+# artifact preserved-hcg-nexus-rootless-deb-run47305992862 (ID 15838436961, until 2027-03-04). It is not pinned here
+# because the importer requires the run that built the commit; Prepare packages stores the bytes on this branch.
+# NOT 0.7.0~beta1: that build stays held on claude/candidate-nexus-0.7.0. Stable and the permanent pricing are unchanged.
+
+[request]
+package = "com.hakmicapitalgroup.hcgnexus"
+version = "0.7.1~beta1"
+architecture = "iphoneos-arm64"
+channel = "candidate"
+
+[source]
+kind = "github-artifact"
+repository = "F1r3srp3nt/HCG-Nexus"
+run_id = 47305992862
+commit = "f0797345cbf315711fd6db503e36d0e6bc92cc67"
+artifact = "hcg-nexus-rootless-deb"
+sha256 = "07a718c1a3aad60e5c9edbf5d85abed260ea9058830f2a83c3df2686eccd9735"

@@ -1,5 +1,14 @@
 # HCG Nexus changelog
 
+## 0.7.1~beta1
+
+Free in HCG Repo Candidate only. CI-tested; real-device testing is pending. Everything in 0.6.0~beta1, plus:
+
+- The central HCG registry and the separate evidence layers from 0.7.0 (0.7.0~beta1 itself was never published).
+- A redesigned **Command Mode**: ecosystem health; FR33D0M, HCG Server and HCG AI cards, which show a live state only from a fresh report; recent activity; and an environment capability list.
+- Groundwork only: Nexus never executes a remote command.
+- Off by default and hidden on the lock screen. Declares iOS 15.0 or later.
+
 ## 0.6.0~beta1
 
 Free in HCG Repo Candidate only. Simulator-tested; real-device testing is pending. Everything in 0.5.0~beta1 (which
